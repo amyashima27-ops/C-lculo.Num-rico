@@ -10,6 +10,7 @@ Repositório dedicada às atividades, exercícios práticos e materiais de estud
 - `Ativ_5CN.ipynb` — Atividade prática de Cálculo Numérico envolvendo sistemas lineares e métodos numéricos.
 - `integracao_numerica_aula_calculo_numerico.ipynb` — Fundamentos e aplicações de integração numérica.
 - `Minha_literatura_matematica` - Poema sobre a matematica de Millôr Fernandes.
+- `Stencil comandos básicos em python` - Resumo sobre os comandos principais do Python.
 
 ### Interpolação Polinomial
 - `atividade_explanatoria_interpolacao_polinomial.ipynb` — 
